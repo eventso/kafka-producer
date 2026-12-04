@@ -6,6 +6,9 @@ jobs:
     timeout-minutes: 5
     runs-on: ubuntu-latest
     name: Push to NuGet.org
+    permissions:
+      id-token: write  # enable GitHub OIDC token issuance for this job
+
     steps:
 
       - name: Checkout repository
