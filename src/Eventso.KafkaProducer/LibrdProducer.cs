@@ -52,7 +52,7 @@ internal static class LibrdProducer
                         handle.DangerousGetHandle(),
                         topic,
                         partition,
-                        (IntPtr)MsgFlags.MSG_F_COPY,
+                        (int)MsgFlags.MSG_F_COPY,
                         pValue == IntPtr.Zero ? (IntPtr)valPtr : pValue, (UIntPtr)val.Length,
                         pKey == IntPtr.Zero ? (IntPtr)keyPtr : pKey, (UIntPtr)key.Length,
                         timestamp,
